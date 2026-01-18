@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --background: 10 12 16;
+  --foreground: 235 237 240;
+
+  --primary: 124 124 255;
+  --secondary: 0 255 213;
+  --accent: 255 122 217;
+
+  --card: 18 20 26;
+  --border: 40 44 52;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+}
